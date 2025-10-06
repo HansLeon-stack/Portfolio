@@ -8,22 +8,22 @@ const Projects = () => {
       title: "Simple Calculator",
       description: "A Simple and responsive calculator app built with React for basic calculator operations.",
       tech: ["React.js", "JavaScript"],
-      github: "https://github.com/HansLeon-stack/HansLeon-stack-Simple-Calculator.git",
+      github: "https://github.com/HansLeon-stack/Simple-Calculator.git",
       featured: true
     },
     {
       title: "Willify",
       description: "Simple music player website built using HTML and CSS. Features an interactive and clean interface similar to modern music apps, focusing on responsive design and user experience.",
       tech: ["HTML", "CSS"],
-      github: "#",
-      featured: false
+      github: "https://github.com/HansLeon-stack/Willify.git",
+      featured: true
     },
     {
       title: "Pacman Game",
       description: "Classic Pacman game created using JavaScript. Players control Pacman to collect points while avoiding ghosts, offering a simple fun gameplay experience.",
       tech: ["JavaScript"],
-      github: "#",
-      featured: false
+      github: "https://github.com/HansLeon-stack/Pacman-Game.git",
+      featured: true
     }
   ];
 
