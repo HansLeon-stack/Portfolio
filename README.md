@@ -34,20 +34,18 @@ This is a personal portfolio project to showcase my skills, projects, and experi
 - **ESLint** (linting)  
 - **Node.js / npm** (package management)  
 
-According to GitHub stats, the repo is ~ 97.4% TypeScript and ~ 1.6% CSS. :contentReference[oaicite:0]{index=0}
+According to GitHub stats, the repo is ~ 97.4% TypeScript and ~ 1.6% CSS.
 
 ---
 
 ## Features
 
 - Responsive layout for desktop, tablet, and mobile  
-- Dark / light mode (if applicable)  
 - Easy to add new project entries  
 - Smooth scrolling and animations  
 - SEO / meta tags  
 - Contact form (or links to email, social)  
 
-*(Add or remove features depending on your implementation.)*
 
 ---
 
