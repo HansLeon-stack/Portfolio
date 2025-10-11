@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center bg-gradient-subtle relative overflow-hidden">
       {/* Animated background gradient */}
-      <div className="absolute inset-0 bg-gradient-primary opacity-10 animate-pulse" />
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-300 to-white via-blue-100 opacity-80 animate-gradient-slow" />
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
